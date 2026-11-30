@@ -122,7 +122,8 @@ def aspect_of(prefix: str) -> str:
 LANGUAGES = (("en", "English", 1), ("ja", "Japanese", 0), ("fr", "French", 2),
              ("es", "Spanish", 3), ("de", "German", 4), ("it", "Italian", 5),
              ("pt-br", "Portuguese (Brazil)", 17), ("ru", "Russian", 8), ("ko", "Korean", 9),
-             ("zh-hant", "Chinese (Traditional)", 10), ("en-gb", "English (UK)", 18))
+             ("zh-hant", "Chinese (Traditional)", 10), ("zh-hans", "Chinese (Simplified)", 11),
+             ("en-gb", "English (UK)", 18))
 
 
 @dataclass
